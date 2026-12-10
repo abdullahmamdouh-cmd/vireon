@@ -1,0 +1,46 @@
+{
+  "labels": [
+    "healthy",
+    "high_contact_resistance",
+    "intermittent_open",
+    "overload",
+    "partial_short"
+  ],
+  "matrix": [
+    [
+      21952,
+      5,
+      0,
+      1,
+      4
+    ],
+    [
+      14,
+      3132,
+      0,
+      1,
+      0
+    ],
+    [
+      0,
+      0,
+      1106,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      319,
+      0
+    ],
+    [
+      3,
+      0,
+      0,
+      0,
+      2263
+    ]
+  ]
+}

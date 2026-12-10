@@ -1,0 +1,19 @@
+# Core numerical, data, and ML stack
+numpy>=2.0,<3
+pandas>=2.2,<4
+scikit-learn>=1.5,<2
+joblib>=1.4,<2
+
+# Visualization, reporting, and notebooks
+matplotlib>=3.9,<4
+reportlab>=4.2,<5
+jupyterlab>=4.2,<5
+
+# Hardware serial bridge and data utilities
+pyserial>=3.5,<4
+requests>=2.32,<3
+python-dotenv>=1.0,<2
+
+# Testing and browser verification
+pytest>=8.0,<10
+playwright>=1.48,<2

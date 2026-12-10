@@ -1,0 +1,28 @@
+# VitalWire ESP32 Production Security Configuration (ESP-IDF v5.x)
+# Target recommended: ESP32-S3 (supports hardware eFuse HMAC peripheral, Secure Boot v2, Release Flash Encryption)
+
+# 1. Release Flash Encryption (burns DISABLE_DL_ENCRYPT / DISABLE_DL_DECRYPT / DIS_DOWNLOAD_MANUAL_ENCRYPT)
+CONFIG_SECURE_FLASH_ENC_ENABLED=y
+CONFIG_SECURE_FLASH_ENCRYPTION_MODE_RELEASE=y
+CONFIG_SECURE_FLASH_CHECK_ENC_EN_IN_APP=y
+
+# 2. Secure Boot v2 (RSA-3072 signed bootloader & application images)
+CONFIG_SECURE_BOOT=y
+CONFIG_SECURE_BOOT_V2_ENABLED=y
+CONFIG_SECURE_SIGNED_APPS_RSA_SCHEME=y
+CONFIG_SECURE_BOOT_SIGNING_KEY="secure_boot_signing_key.pem"
+
+# 3. Disable JTAG & Harden ROM Download Mode
+# CONFIG_SECURE_BOOT_ALLOW_JTAG is not set
+CONFIG_SECURE_UART_ROM_DL_MODE_DISABLED=y
+
+# 4. Bootloader Partition Offset (required for larger signed + encrypted bootloader)
+CONFIG_PARTITION_TABLE_OFFSET=0x10000
+CONFIG_BOOTLOADER_LOG_LEVEL_WARN=y
+CONFIG_LOG_DEFAULT_LEVEL_INFO=y
+
+# 5. PSA Crypto & Watchdog Hardening
+CONFIG_MBEDTLS_PSA_CRYPTO_C=y
+CONFIG_ESP_INT_WDT=y
+CONFIG_ESP_TASK_WDT_EN=y
+CONFIG_COMPILER_OPTIMIZATION_SIZE=y

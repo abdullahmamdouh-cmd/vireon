@@ -1,0 +1,38 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.env
+venv/
+env/
+.venv/
+.pytest_cache/
+.ruff_cache/
+htmlcov/
+*.egg-info/
+Thumbs.db
+.DS_Store
+*.log
+
+# Large generated dataset binaries (>100MB)
+*.parquet
+
+# Flutter & Dart build artifacts
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+.packages
+build/
+
+# Scratch and agent caches
+scratch/
+.agents/
+.omo/
+tasks/
+.coverage
+vireon_work/
+vireon_work_smoke/
+share.zip
+artifacts/v0_1/reports/*.jsonl
+artifacts/References/
